@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMW Content</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">BMW CLUB</div>
+    <div class="burger">☰</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="content.html">Content</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</header>
+
+<div class="container">
+    <h2>BMW Models</h2>
+
+    <input type="text" id="searchInput" placeholder="Search model...">
+
+    <div class="content-item">
+        <h3>BMW M5</h3>
+        <p>Sport sedan...</p>
+        <button class="readMoreBtn" data-fulltext="BMW M5 არის ერთ-ერთი საუკეთესო სპორტული სედანი მსოფლიოში...">Read More</button>
+    </div>
+
+    <div class="content-item">
+        <h3>BMW X5</h3>
+        <p>Luxury SUV...</p>
+        <button class="readMoreBtn" data-fulltext="BMW X5 არის პრემიუმ SUV ძლიერი და კომფორტული დიზაინით...">Read More</button>
+    </div>
+</div>
+
+<!-- READ MORE Modal -->
+<div id="readMoreModal" class="modal">
+    <div class="modal-content">
+        <span id="closeContentModal" class="close">×</span>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<script src="js/content.js"></script>
+</body>
+</html>

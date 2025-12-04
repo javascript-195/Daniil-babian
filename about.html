@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>About</title>
+    <link rel="stylesheet" href="about.css" />
+</head>
+
+<body>
+    <header>
+<nav>
+<div class="logo">BMW MINI SITE</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="content.html">Content</a></li>
+<li><a href="register.html">Register</a></li>
+<li><a href="login.html">Login</a></li>
+</ul>
+<div class="burger">☰</div>
+</nav>
+</header>
+
+
+<style>
+
+header {
+width: 100%;
+background: #111;
+box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+position: sticky;
+top: 0;
+z-index: 100;
+}
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 20px;
+max-width: 1200px;
+margin: auto;
+}
+.logo {
+font-size: 24px;
+font-weight: bold;
+color: #fff;
+}
+.nav-links {
+display: flex;
+list-style: none;
+gap: 20px;
+}
+.nav-links li a {
+text-decoration: none;
+color: #fff;
+font-size: 16px;
+padding: 8px 12px;
+transition: 0.3s;
+}
+.nav-links li a:hover {
+background: #0077ff;
+border-radius: 5px;
+}
+.burger {
+display: none;
+font-size: 24px;
+color: #fff;
+cursor: pointer;
+}
+
+
+
+@media (max-width: 768px) {
+.nav-links {
+position: absolute;
+right: 0;
+height: 100vh;
+top: 0;
+background: #111;
+flex-direction: column;
+align-items: center;
+width: 60%;
+transform: translateX(100%);
+transition: transform 0.3s ease-in;
+padding-top: 60px;
+}
+.nav-links.nav-active {
+transform: translateX(0);
+}
+.burger {
+display: block;
+}
+}
+</style>
+
+    <section class="about-hero">
+        <h1>About BMW Mini Site</h1>
+        <p>Discover the passion, engineering, and legacy behind BMW.</p>
+    </section>
+
+
+    <section class="about-cards">
+        <div class="about-card">
+            <h2>Who We Are</h2>
+            <p>We are a team of car enthusiasts dedicated to showcasing BMW models and tech.</p>
+        </div>
+        <div class="about-card">
+            <h2>What We Do</h2>
+            <p>We create simple educational web projects for school practice.</p>
+        </div>
+        <div class="about-card">
+            <h2>Why BMW?</h2>
+            <p>BMW combines performance, elegance, and engineering — the perfect inspiration.</p>
+        </div>
+    </section>
+
+
+
+    <section class="about-hero">
+        <h1>About BMW Mini Site</h1>
+        <p>Discover the passion, engineering, and legacy behind BMW.</p>
+    </section>
+
+
+
+
+    <footer class="main-footer">
+        <p>© 2025 BMW Mini Project | Created for school practice</p>
+    </footer>
+
+
+    <script src="js/about.js"></script>
+</body>
+
+</html>
